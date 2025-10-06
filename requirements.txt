@@ -1,0 +1,10 @@
+requests
+pandas
+seaborn
+matplotlib
+rapidfuzz
+streamlit
+psycopg2-binary
+sqlalchemy
+python-dotenv
+plotly
