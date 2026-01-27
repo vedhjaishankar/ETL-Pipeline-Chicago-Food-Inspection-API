@@ -4,12 +4,6 @@ Markdown
 ## Project Overview
 This repository contains a production-grade ETL (Extract, Transform, Load) pipeline that processes high-volume, live data from the City of Chicago’s Data Portal. The system automates the ingestion of 300K+ inspection records via the OData (Open Data Protocol) API into a structured PostgreSQL data warehouse, providing actionable public health insights through a geospatial dashboard.
 
-## Key Features & Impact (Google XYZ)
-* **Streamlined large-scale data ingestion** for 300K+ city records by engineering a modular ETL pipeline utilizing the Chicago Data Portal’s OData API and PostgreSQL.
-* **Ensured 100% data consistency** for the production environment by implementing automated validation scripts and transformation protocols within `transform.py`.
-* **Improved public health risk interpretability** by building an interactive Streamlit geospatial dashboard utilizing GeoJSON data to map violation density by zip code.
-* **Guaranteed 100% reproducible deployment** and environment stability across platforms by containerizing the modular workflow with Docker and Docker Compose.
-
 ## Repository Structure
 * **`extract.py`**: Handles API authentication and raw data ingestion from the OData protocol.
 * **`transform.py`**: Cleanses, validates, and prepares 250k+ records for relational storage.
