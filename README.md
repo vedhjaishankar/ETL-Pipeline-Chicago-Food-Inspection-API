@@ -12,17 +12,17 @@ This repository contains a production-grade ETL (Extract, Transform, Load) pipel
 
 ## Repository Structure
 * **`extract.py`**: Handles API authentication and raw data ingestion from the OData protocol.
-* [cite_start]**`transform.py`**: Cleanses, validates, and prepares 250k+ records for relational storage[cite: 36].
+* **`transform.py`**: Cleanses, validates, and prepares 250k+ records for relational storage[cite: 36].
 * **`load.py`**: Manages the automated loading process into the PostgreSQL production environment.
-* [cite_start]**`streamlit_app.py`**: The frontend dashboard displaying geospatial heatmaps and temporal trends[cite: 37].
+* **`streamlit_app.py`**: The frontend dashboard displaying geospatial heatmaps and temporal trends[cite: 37].
 * **`Zip_Codes.geojson`**: Spatial data used for mapping violation density.
-* [cite_start]**`docker-compose.yml` & `Dockerfile`**: Orchestrates the multi-container environment (Python + PostgreSQL)[cite: 38].
+* **`docker-compose.yml` & `Dockerfile`**: Orchestrates the multi-container environment (Python + PostgreSQL)[cite: 38].
 
 ## Technical Stack
-* [cite_start]**Language:** Python (Pandas, SQLAlchemy) [cite: 44]
-* [cite_start]**Database:** PostgreSQL [cite: 44, 45]
-* [cite_start]**Visualization:** Streamlit, Plotly [cite: 44]
-* [cite_start]**Infrastructure:** Docker, Docker Compose [cite: 45]
+* **Language:** Python (Pandas, SQLAlchemy) 
+* **Database:** PostgreSQL 
+* **Visualization:** Streamlit, Plotly 
+* **Infrastructure:** Docker, Docker Compose 
 
 ## Getting Started
 
