@@ -5,18 +5,18 @@ Markdown
 This repository contains a production-grade ETL (Extract, Transform, Load) pipeline that processes high-volume, live data from the City of Chicago’s Data Portal. The system automates the ingestion of 300K+ inspection records via the OData (Open Data Protocol) API into a structured PostgreSQL data warehouse, providing actionable public health insights through a geospatial dashboard.
 
 ## Key Features & Impact (Google XYZ)
-* [cite_start]**Streamlined large-scale data ingestion** for 300K+ city records by engineering a modular ETL pipeline utilizing the Chicago Data Portal’s OData API and PostgreSQL[cite: 34, 36].
-* [cite_start]**Ensured 100% data consistency** for the production environment by implementing automated validation scripts and transformation protocols within `transform.py`[cite: 36].
-* [cite_start]**Improved public health risk interpretability** by building an interactive Streamlit geospatial dashboard utilizing GeoJSON data to map violation density by zip code[cite: 37].
-* [cite_start]**Guaranteed 100% reproducible deployment** and environment stability across platforms by containerizing the modular workflow with Docker and Docker Compose[cite: 38].
+* **Streamlined large-scale data ingestion** for 300K+ city records by engineering a modular ETL pipeline utilizing the Chicago Data Portal’s OData API and PostgreSQL.
+* **Ensured 100% data consistency** for the production environment by implementing automated validation scripts and transformation protocols within `transform.py`.
+* **Improved public health risk interpretability** by building an interactive Streamlit geospatial dashboard utilizing GeoJSON data to map violation density by zip code.
+* **Guaranteed 100% reproducible deployment** and environment stability across platforms by containerizing the modular workflow with Docker and Docker Compose.
 
 ## Repository Structure
 * **`extract.py`**: Handles API authentication and raw data ingestion from the OData protocol.
-* **`transform.py`**: Cleanses, validates, and prepares 250k+ records for relational storage[cite: 36].
+* **`transform.py`**: Cleanses, validates, and prepares 250k+ records for relational storage.
 * **`load.py`**: Manages the automated loading process into the PostgreSQL production environment.
-* **`streamlit_app.py`**: The frontend dashboard displaying geospatial heatmaps and temporal trends[cite: 37].
+* **`streamlit_app.py`**: The frontend dashboard displaying geospatial heatmaps and temporal trends.
 * **`Zip_Codes.geojson`**: Spatial data used for mapping violation density.
-* **`docker-compose.yml` & `Dockerfile`**: Orchestrates the multi-container environment (Python + PostgreSQL)[cite: 38].
+* **`docker-compose.yml` & `Dockerfile`**: Orchestrates the multi-container environment (Python + PostgreSQL).
 
 ## Technical Stack
 * **Language:** Python (Pandas, SQLAlchemy) 
